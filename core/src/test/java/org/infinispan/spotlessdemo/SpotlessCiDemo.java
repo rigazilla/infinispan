@@ -1,6 +1,5 @@
 package org.infinispan.spotlessdemo;
 
-import java.util.List;
 
 /**
  * Throwaway file used only to demonstrate the Spotless CI check on a fork PR.
